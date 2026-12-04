@@ -1063,7 +1063,8 @@ async function loadProfile(){PROFILE=null;if(!USER)return;const {data}=await sb.
 async function busy(id,label,f){const b=document.getElementById(id);if(!b)return f();const t=b.textContent;b.disabled=true;b.textContent=label;try{return await f()}finally{if(b.isConnected){b.disabled=false;b.textContent=t}}}
 function acctSent(email,what,resend,after){const B=$("#acctBox");
   B.innerHTML=`<div class="sent"><h3>Check your email</h3><p>We sent ${what} to <b>${esc(email)}</b>.${after?" "+after:""}</p>
-    <p class="muted" style="font-size:13px">It comes from Housing Comps (noreply@montarav.com). Not there in a couple of minutes? Check spam or promotions.</p>
+    <p style="margin-bottom:4px"><b>Don't see it within two minutes?</b></p>
+    <ul style="margin:0 0 12px;padding-left:20px"><li>Check your spam or junk folder, and Promotions if you use Gmail.</li><li>Search your email for <b>Housing Comps</b> or <b>noreply@montarav.com</b>, the sender.</li>${resend?'<li>Still nothing? Press "Send it again" below.</li>':""}</ul>
     <div class="acts">${resend?'<button class="btn ghost" type="button" id="aResend">Send it again</button>':""}<button class="btn" type="button" id="aDone">Close</button></div><div class="msg" id="acctMsg"></div></div>`;
   document.getElementById("aDone").onclick=()=>{PENDING=null;$("#acct").classList.remove("show")};
   if(resend)document.getElementById("aResend").onclick=()=>busy("aResend","Sending…",async()=>{const {error}=await resend();acctMsg(error?error.message:"Sent again.")})}
