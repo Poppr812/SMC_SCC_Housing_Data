@@ -22,7 +22,7 @@ header .hlogo{display:flex;background:#fff;border-radius:6px;padding:2px;flex:no
 .badge{background:var(--gold);color:var(--ink);font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px}
 header .sub{font-size:12px;opacity:.8}
 .bar{background:var(--card);border-bottom:1px solid var(--rule);padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
-.ctl{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--gray)}
+.ctl{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--ink)}
 .lblrow{display:flex;gap:10px;align-items:baseline}.lnk{border:none;background:none;padding:0;font:inherit;font-size:12px;color:var(--gray);cursor:pointer;text-decoration:underline}.lnk:hover{color:var(--ink)}
 .ctl select,.ctl input[type=text],.ctl input[type=search],.ctl input[type=number]{font:inherit;font-size:13px;color:var(--ink);padding:5px 7px;border:1px solid var(--rule);border-radius:5px;background:#fff}
 .dd{position:relative}
@@ -312,7 +312,6 @@ footer{font-size:11px;color:var(--gray);padding:6px 16px;background:var(--card);
   <span class="sub" id="headSub"></span>
   <span class="spacer"></span>
   <button class="hbtn" type="button" id="aboutBtn">About</button>
-  <button class="hbtn" type="button" id="contribTop">Add or correct info</button>
   <button class="hbtn" type="button" id="acctBtn">Sign in</button>
 </header>
 
@@ -1153,7 +1152,6 @@ function openContrib(rec,topic){requireLogin("Sign in to add or correct informat
   CB={rec:rec||null,topic:topic||null};
   $("#cbFor").textContent=rec?`${rec.id} · ${rec.name}`+(topic?` · ${topic}`:""):"A new project, sale or refinancing, or any correction";
   $("#cbUrl").value="";$("#cbText").value="";$("#cbOk").checked=false;$("#contrib").classList.add("show")})}
-$("#contribTop").onclick=()=>openContrib(null);
 $("#cbGo").onclick=async()=>{
   const url=$("#cbUrl").value.trim(),txt=$("#cbText").value.trim();
   if(!url&&!txt){toast("Add a source link or what you know");return}
