@@ -1,4 +1,4 @@
--- Housing Comps: accounts, saved searches, contributions, activity log.
+-- Housing Pipeline: accounts, saved searches, contributions, activity log.
 -- Run once in Supabase: SQL Editor -> New query -> paste this file -> Run.
 -- Safe to re-run (drops and recreates policies; tables are created only if missing).
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Housing Comps</title>
+<title>Housing Pipeline</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js"></script>
@@ -277,7 +277,7 @@ footer{font-size:11px;color:var(--gray);padding:6px 16px;background:var(--card);
   </div>
   <div class="wmain">
     <div class="whero"><div>
-      <div class="wkick">Housing Comps <span class="badge">BETA</span></div>
+      <div class="wkick">Housing Pipeline <span class="badge">BETA</span></div>
       <div class="wby">by Montara Ventures, a Montara Proptech initiative</div>
       <h2>Every housing project in San Mateo and Santa Clara Counties, with the source behind every fact.</h2>
       <p class="wlead" id="wCounts"></p>
@@ -307,7 +307,7 @@ footer{font-size:11px;color:var(--gray);padding:6px 16px;background:var(--card);
 
 <header>
   <a class="hlogo" href="https://www.montarav.com/" target="_blank" rel="noopener" title="Montara Ventures"><img src="montara-ventures-logo.png" alt="Montara Ventures" onerror="this.parentNode.remove()"></a>
-  <h1>Housing Comps</h1>
+  <h1>Housing Pipeline</h1>
   <span class="badge">BETA</span>
   <span class="sub" id="headSub"></span>
   <span class="spacer"></span>
@@ -443,7 +443,7 @@ footer{font-size:11px;color:var(--gray);padding:6px 16px;background:var(--card);
 
 <div class="modal" id="priv"><div class="box">
   <h3>Privacy</h3>
-  <p style="font-size:13px">Housing Comps keeps a log of how the site is used: sign-ins, searches and search boundaries, records opened, saved searches, contributions and exports. Visitors who aren't signed in are logged under a random browser ID; signed-in activity is tied to the account.</p>
+  <p style="font-size:13px">Housing Pipeline keeps a log of how the site is used: sign-ins, searches and search boundaries, records opened, saved searches, contributions and exports. Visitors who aren't signed in are logged under a random browser ID; signed-in activity is tied to the account.</p>
   <p style="font-size:13px">The log is used to run and improve the site and to understand who uses it. It is visible only to the site owner. Your email is never shown publicly, and your information is not sold. Contributions are credited the way you choose.</p>
   <p style="font-size:13px">To see or delete what's stored about you, email the site owner.</p>
   <div class="acts"><button class="btn" type="button" onclick="$('#priv').classList.remove('show')">Close</button></div>
@@ -451,11 +451,11 @@ footer{font-size:11px;color:var(--gray);padding:6px 16px;background:var(--card);
 
 <div class="modal" id="terms"><div class="box" style="width:min(580px,92vw)">
   <h3>Terms of use</h3>
-  <p style="font-size:13px"><b>What this is.</b> Housing Comps is a project of Montara Ventures. It is in beta and free to use. It is a record of what public sources say about housing projects in San Mateo and Santa Clara Counties.</p>
+  <p style="font-size:13px"><b>What this is.</b> Housing Pipeline is a project of Montara Ventures. It is in beta and free to use. It is a record of what public sources say about housing projects in San Mateo and Santa Clara Counties.</p>
   <p style="font-size:13px"><b>No warranty.</b> The data is provided as is. Sources can be wrong, out of date or in conflict, and the site shows them as found. Check the linked source before relying on any fact. Nothing here is investment, legal, appraisal or lending advice.</p>
   <p style="font-size:13px"><b>What you may do.</b> The database is licensed under the <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">Open Database License (ODbL)</a>. You may copy, use and build on it, including commercially, if you give credit and release any adapted database you publish under the same license. The site's code is under the MIT License.</p>
-  <p style="font-size:13px"><b>How to give credit.</b> Credit "Housing Comps, Montara Ventures" and link to this site. <b>Press and publications:</b> when you use a figure, map, table or report from Housing Comps, cite it by that name with a link, alongside the original public source if you name one.</p>
-  <p style="font-size:13px"><b>What stays ours.</b> The Montara Ventures name and logo, the Housing Comps name, and the design of the site and its reports are not covered by the open licenses. Don't present a report as your own work or suggest Montara Ventures endorses yours.</p>
+  <p style="font-size:13px"><b>How to give credit.</b> Credit "Housing Pipeline, Montara Ventures" and link to this site. <b>Press and publications:</b> when you use a figure, map, table or report from Housing Pipeline, cite it by that name with a link, alongside the original public source if you name one.</p>
+  <p style="font-size:13px"><b>What stays ours.</b> The Montara Ventures name and logo, the Housing Pipeline name, and the design of the site and its reports are not covered by the open licenses. Don't present a report as your own work or suggest Montara Ventures endorses yours.</p>
   <p style="font-size:13px"><b>What belongs to others.</b> Linked articles, documents and images belong to their publishers and creators. An image is removed on request from its owner.</p>
   <p style="font-size:13px"><b>Changes.</b> These terms may change as the beta develops. Questions: email the site owner.</p>
   <div class="acts"><button class="btn" type="button" onclick="$('#terms').classList.remove('show')">Close</button></div>
@@ -480,9 +480,9 @@ const whiteEdge = c=>c==="#FFFFFF"?`;box-shadow:inset 0 0 0 1px ${WHITE_EDGE}`:"
 
 /* ---------- helpers ---------- */
 const $=s=>document.querySelector(s);
-const CREDIT_AS="Housing Comps, Montara Ventures";
+const CREDIT_AS="Housing Pipeline, Montara Ventures";
 function creditLines(url){const d=new Date().toLocaleDateString("en-CA");return [
-  `© ${new Date().getFullYear()} Montara Ventures. Housing Comps: data as of ${DATA.built}, generated ${d}.`,
+  `© ${new Date().getFullYear()} Montara Ventures. Housing Pipeline: data as of ${DATA.built}, generated ${d}.`,
   `Compiled from public records; each fact links to its source. Database licensed under ODbL.`,
   `When you use this, credit "${CREDIT_AS}" and link ${url||SITE_URL}`]}
 function creditHtml(url){return `<div class="credit">${creditLines(url).map(esc).join("<br>")}</div>`}
@@ -764,10 +764,10 @@ $("#saveMenu").addEventListener("click",e=>{const b=e.target.closest("[data-i]")
 async function copyLink(){try{await navigator.clipboard.writeText(location.href);toast("Link copied. It reopens this exact search.")}catch(e){prompt("Copy this link:",location.href)}};
 function applyHash(){const s=hashToState();if(s)setState(s);render()}
 
-/* news and trade links carry utm_source so publishers can see readers came from Housing Comps; stored URLs stay exact */
+/* news and trade links carry utm_source so publishers can see readers came from Housing Pipeline; stored URLs stay exact */
 const UTM_TYPES=new Set(["News article","Trade publication","Trade listing"]);
 function outUrl(S){if(!UTM_TYPES.has(S.type)||/\.pdf($|\?)/i.test(S.url))return S.url;
-  try{const u=new URL(S.url);if(!u.searchParams.has("utm_source"))u.searchParams.set("utm_source","housingcomps");return u.toString()}catch(e){return S.url}}
+  try{const u=new URL(S.url);if(!u.searchParams.has("utm_source"))u.searchParams.set("utm_source","housingpipeline");return u.toString()}catch(e){return S.url}}
 function findTip(tpl,r){
   const apns=r.parcels.map(p=>p.apn), street=(r.addresses[0]?.text||r.name).split(",")[0];
   const pf=(r.facts.planning_file?.claims||[]).flatMap(c=>String(c.value).split(/[,;\s]+/)).filter(x=>/^[A-Z]{1,5}\d{2}-\d{2,4}/.test(x));
@@ -999,7 +999,7 @@ function styleSheet(ws,cols,rows,urlCols){
   ws.autoFilter={from:{row:1,column:1},to:{row:1,column:cols.length}};
 }
 async function buildXlsx(rows,cols,srcRows,fname,scope){
-  const wb=new ExcelJS.Workbook();wb.creator="Housing Comps";
+  const wb=new ExcelJS.Workbook();wb.creator="Housing Pipeline";
   const ws=wb.addWorksheet("Records");styleSheet(ws,cols,rows,["Record URL"]);
   if(scope==="standard"){
     const n=rows.length,letter=c=>String.fromCharCode(65+cols.indexOf(c));
@@ -1025,7 +1025,7 @@ $("#expGo").onclick=()=>{
     requireLogin(`Exports of more than ${LIMIT[scope]} records${scope==="standard"?"":" with source references"} need a free account. Your selection has ${rows.length}.`,()=>$("#expBtn").click());return}
   track("export",{scope,fmt,count:rows.length,ids:rows.length<=60?filtered().map(r=>r.id):undefined});
   const cols=[...new Set(rows.flatMap(r=>Object.keys(r)))].filter(c=>!c.startsWith("_"));
-  const fname=`housing_comps_${scope}_${new Date().toISOString().slice(0,10)}`;
+  const fname=`housing_pipeline_${scope}_${new Date().toISOString().slice(0,10)}`;
   if(fmt==="xlsx"){
     if(!window.ExcelJS){toast("Excel library didn't load (needs internet)");return}
     const recs=filtered(),used=[...new Set(recs.flatMap(r=>Object.keys(r.srcLabels)))].sort();
@@ -1203,12 +1203,12 @@ function renderAdmin(){
 async function setContribStatus(id,status){const {error}=await sb.from("contributions").update({status}).eq("id",id);if(error){toast(error.message);return}const c=ADM.contribs.find(x=>x.id===id);if(c)c.status=status;toast("Marked "+status)}
 async function adminXlsx(){
   if(!window.ExcelJS||!ADM)return;const {users,contribs,acts}=ADM,byId=Object.fromEntries(users.map(u=>[u.id,u]));
-  const wb=new ExcelJS.Workbook();wb.creator="Housing Comps";
+  const wb=new ExcelJS.Workbook();wb.creator="Housing Pipeline";
   const sheet=(name,rows)=>{if(rows.length)styleSheet(wb.addWorksheet(name),Object.keys(rows[0]),rows,[])};
   sheet("Accounts",users.map(u=>({Email:u.email||"",Name:u.name||"",Alias:u.alias||"",Company:u.company||"",Role:u.role||"",LinkedIn:u.linkedin||"",Joined:u.created_at.slice(0,10)})));
   sheet("Contributions",contribs.map(c=>({Date:c.created_at.slice(0,16).replace("T"," "),From:(byId[c.user_id]||{}).email||"",Record:c.record_id||"",Topic:c.topic||"",Source:c.source_url||"",Details:c.details||"",Credit:c.credit_as||"",Status:c.status})));
   sheet("Activity",acts.map(a=>({When:a.created_at.slice(0,19).replace("T"," "),Who:a.user_id&&byId[a.user_id]?byId[a.user_id].email:"visitor "+(a.session_id||"").slice(0,6),Event:a.event,Detail:JSON.stringify(a.detail||{})})));
-  const buf=await wb.xlsx.writeBuffer();const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([buf]));a.download=`housing_comps_admin_${new Date().toISOString().slice(0,10)}.xlsx`;a.click();
+  const buf=await wb.xlsx.writeBuffer();const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([buf]));a.download=`housing_pipeline_admin_${new Date().toISOString().slice(0,10)}.xlsx`;a.click();
 }
 
 /* ---------- advanced filters ---------- */
@@ -1287,7 +1287,7 @@ function pipelineXlsx(rs,radius,area){
   if(!window.ExcelJS){toast("Excel library didn't load (needs internet)");return}
   if(!USER&&rs.length>LIMIT.standard){requireLogin(`Exports of more than ${LIMIT.standard} records need a free account. This report has ${rs.length}.`,()=>openPipeline(true));return}
   const rows=rs.map(r=>{const m=r.summary,u=m.units_range;return {"Project":r.name,"Stage":m.status,"Affordability":affText(r),"Units":u&&u[0]===u[1]?u[0]:m.units_display||"","Type":short(m.product_type),"Developer / applicant":developerOf(r),"Delivery (source-stated)":deliveryOf(r),"Your delivery date":"","Last movement":m.latest_event||"",...(radius?{"Distance (mi)":+miles(SHAPE,r).toFixed(1)}:{}),"Record URL":SITE_URL+"#r="+r.id}});
-  const wb=new ExcelJS.Workbook();wb.creator="Housing Comps";
+  const wb=new ExcelJS.Workbook();wb.creator="Housing Pipeline";
   const ws=wb.addWorksheet("Pipeline");styleSheet(ws,Object.keys(rows[0]),rows,["Record URL"]);ws.views=[{state:"frozen",xSplit:1,ySplit:1}];
   aboutSheet(wb);track("export",{scope:"pipeline",fmt:"xlsx",count:rows.length,area});
   wb.xlsx.writeBuffer().then(buf=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([buf],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}));a.download=repFileName()+".xlsx";a.click()});
@@ -1310,7 +1310,7 @@ const bestVal=(r,k)=>{const f=r.facts[k];if(!f)return null;const c=f.claims[f.cl
 const TYPE_LBL={"Condominiums":"Condos"},TYPE_PL={"Apartments":"Apartments","Condominiums":"Condos","Townhomes":"Townhomes","Single-family":"Single-family homes","Mixed product":"Mixed-product projects"};
 const affText=r=>r.summary.aff_label+(r.summary.tax_credit?" · TC/bonds":"");
 const abbr4=t=>{const w=(t||"").replace(/[^A-Za-z]/g,"").slice(0,4);return w?w[0].toUpperCase()+w.slice(1):""};
-function repFileName(){ /* e.g. "Midd 1MR Housing Comps 2026.11.08" */
+function repFileName(){ /* e.g. "Midd 1MR Housing Pipeline 2026.11.08" */
   const s=getState(),d=new Date(),dd=`${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,"0")}.${String(d.getDate()).padStart(2,"0")}`;
   const rs=filtered(),topJur=()=>{const c={};rs.forEach(r=>{const j=r.summary.jurisdiction;c[j]=(c[j]||0)+1});return Object.keys(c).sort((a,b)=>c[b]-c[a])[0]||""};
   let loc,kind;
@@ -1319,7 +1319,7 @@ function repFileName(){ /* e.g. "Midd 1MR Housing Comps 2026.11.08" */
   else if(!s.areas){loc="SMSC";kind="ALL"}
   else{const whole=Object.entries(REG.areas).find(([,a])=>a.length===s.areas.length&&a.every(x=>s.areas.includes(x)));
     if(whole){loc=abbr4(whole[0]);kind="CNTY"}else{loc=abbr4(s.areas[0]);kind=s.areas.length===1?"CITY":`${s.areas.length}CITIES`}}
-  return `${loc||"Area"} ${kind} Housing Comps ${dd}`;
+  return `${loc||"Area"} ${kind} Housing Pipeline ${dd}`;
 }
 /* any print of an open report (button or Ctrl+P) saves under the report's file name */
 let TITLE0=null;
