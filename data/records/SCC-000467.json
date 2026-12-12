@@ -183,6 +183,13 @@
             "SRC-003351"
           ],
           "note": "132 resident garage spaces and 22 guest spaces"
+        },
+        {
+          "value": 153,
+          "src": [
+            "SRC-004308"
+          ],
+          "note": "SF YIMBY, Dec. 2026; plus 66 bicycle spaces"
         }
       ]
     },
@@ -201,6 +208,34 @@
           "note": "Moderate-income"
         }
       ]
+    },
+    "unit_mix": {
+      "claims": [
+        {
+          "value": {
+            "studio": 0,
+            "1br": 0,
+            "2br": 0,
+            "3br": 14,
+            "4br+": 52
+          },
+          "src": [
+            "SRC-004308"
+          ],
+          "note": "SF YIMBY, Dec. 2026"
+        }
+      ]
+    },
+    "stories": {
+      "claims": [
+        {
+          "value": 3,
+          "src": [
+            "SRC-004308"
+          ],
+          "note": "Nine three-story structures"
+        }
+      ]
     }
   },
   "construction_notes": [
@@ -214,6 +249,12 @@
       "text": "Mountain View Voice: nine buildings of seven to nine units; site is on the Cortese List for former fuel tanks removed in 1984; applicant's attorney argues an AB 130 CEQA exemption; Magnussen is relocating to Old Middlefield Road in Mountain View.",
       "src": [
         "SRC-003351"
+      ]
+    },
+    {
+      "text": "SF YIMBY (Dec. 9, 2026) gives total floor area as 157,500 sq ft on about three acres.",
+      "src": [
+        "SRC-004308"
       ]
     }
   ],
@@ -267,11 +308,30 @@
       "src": [
         "SRC-003351"
       ]
+    },
+    {
+      "role": "Landscape architect",
+      "company": "Van Dorn Abel Landscape Architects",
+      "contact": null,
+      "linkedin": null,
+      "src": [
+        "SRC-004308"
+      ]
     }
   ],
   "financing": [],
   "groups": {},
-  "events": [],
+  "events": [
+    {
+      "date": "2026-12-09",
+      "type": "Other",
+      "label": "Planning and Transportation Commission meeting on the project; outcome not reported in source",
+      "src": [
+        "SRC-004308"
+      ],
+      "estimated": false
+    }
+  ],
   "history": [
     {
       "date": "2026-11-03",
@@ -285,6 +345,11 @@
     },
     {
       "date": "2026-11-19",
+      "by": "Paul via Claude",
+      "action": "Updated from city, state and news sources"
+    },
+    {
+      "date": "2026-12-12",
       "by": "Paul via Claude",
       "action": "Updated from city, state and news sources"
     }

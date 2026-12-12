@@ -179,6 +179,14 @@
           "src": [
             "SRC-001224"
           ]
+        },
+        {
+          "value": 107212,
+          "src": [
+            "SRC-004310",
+            "SRC-004311"
+          ],
+          "note": "Office area per JLL and the developer's page"
         }
       ]
     },
@@ -269,6 +277,18 @@
           ]
         }
       ]
+    },
+    "parking_spaces": {
+      "claims": [
+        {
+          "value": 103,
+          "src": [
+            "SRC-004310",
+            "SRC-004311"
+          ],
+          "note": "103 stalls on two subterranean levels"
+        }
+      ]
     }
   },
   "construction_notes": [
@@ -296,6 +316,12 @@
       "src": [
         "SRC-001116"
       ]
+    },
+    {
+      "text": "Mecah Ventures' project page (read Dec. 12, 2026): 32 apartments, 145,179 sq ft total, 107,212 sq ft commercial, six stories, 103 stalls; land closed, loan closed and a guaranteed maximum price contract signed with a general contractor. Mecah's home page labels the project Under Construction. The city describes a 128,343 sq ft building.",
+      "src": [
+        "SRC-004311"
+      ]
     }
   ],
   "parties": [
@@ -319,9 +345,38 @@
       "src": [
         "SRC-003694"
       ]
+    },
+    {
+      "role": "Lender",
+      "company": "Cirrus Real Estate Partners",
+      "contact": null,
+      "linkedin": null,
+      "src": [
+        "SRC-004310"
+      ]
+    },
+    {
+      "role": "Broker",
+      "company": "JLL Capital Markets",
+      "contact": null,
+      "linkedin": null,
+      "src": [
+        "SRC-004310"
+      ]
     }
   ],
-  "financing": [],
+  "financing": [
+    {
+      "type": "Construction loan",
+      "provider": "Cirrus Real Estate Partners",
+      "program": "Three-year floating-rate loan arranged by JLL Capital Markets",
+      "amount": 111200000,
+      "date": "2026-12",
+      "src": [
+        "SRC-004310"
+      ]
+    }
+  ],
   "groups": {},
   "events": [
     {
@@ -360,6 +415,33 @@
         "SRC-003693"
       ],
       "estimated": false
+    },
+    {
+      "date": "2026-12",
+      "type": "Construction start",
+      "label": "Construction start expected late 2026 (JLL)",
+      "src": [
+        "SRC-004310"
+      ],
+      "estimated": true
+    },
+    {
+      "date": "2026-12-07",
+      "type": "Other",
+      "label": "$111.2 million construction loan from Cirrus Real Estate Partners announced",
+      "src": [
+        "SRC-004310"
+      ],
+      "estimated": false
+    },
+    {
+      "date": "2029",
+      "type": "Completion",
+      "label": "Completion expected early 2029 (JLL)",
+      "src": [
+        "SRC-004310"
+      ],
+      "estimated": true
     }
   ],
   "history": [
@@ -370,6 +452,11 @@
     },
     {
       "date": "2026-11-20",
+      "by": "Paul via Claude",
+      "action": "Updated from city, state and news sources"
+    },
+    {
+      "date": "2026-12-12",
       "by": "Paul via Claude",
       "action": "Updated from city, state and news sources"
     }
